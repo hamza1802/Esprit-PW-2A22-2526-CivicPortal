@@ -1,87 +1,101 @@
+# CivicPortal
 
-🏛️ CivicPortal
-Modernizing Public Governance through Digital Accessibility
+![Academic](https://img.shields.io/badge/ESPRIT-2nd%20Year%20Web%20Project%20(2025%E2%80%932026)-111111?style=flat-square)
+![Module](https://img.shields.io/badge/Module-ICSI-111111?style=flat-square)
+![Stack](https://img.shields.io/badge/Stack-HTML%20%7C%20CSS%20%7C%20JavaScript-111111?style=flat-square)
 
-Bridging the gap between citizens and municipal offices by digitizing administrative workflows, eliminating physical bottlenecks, and enhancing transparency for all stakeholders.
+**Modernizing Public Governance through Digital Accessibility**
 
-📑 Table of Contents
-About the Project
+Developed as part of the *Introduction to Information Systems Design (ICSI)* module in the 2nd Year Engineering Program at **ESPRIT School of Engineering (2025–2026)**, CivicPortal bridges the gap between citizens and municipal offices by digitizing administrative workflows, eliminating physical bottlenecks, and improving transparency.
 
-Key Features
+---
 
-System Architecture
+## Table of Contents
 
-Tech Stack
+- [About the Project](#about-the-project)
+- [Key Features](#key-features)
+- [System Architecture](#system-architecture)
+- [Module Branches](#module-branches)
+- [Tech Stack](#tech-stack)
+- [Contributors](#contributors)
+- [Acknowledgments](#acknowledgments)
 
-Getting Started
+---
 
-Contributors
+## About the Project
 
-Acknowledgments
+CivicPortal is a centralized hub designed to digitize public municipal services. Citizens can submit document requests, schedule appointments, participate in community forums, and submit feedback through a unified web interface, while municipal workers and administrators validate requests and monitor service metrics.
 
-📖 About the Project
-CivicPortal is a centralized hub designed to digitize public services. Developed as part of the Introduction to Information Systems Design (ICSI) module, this platform allows citizens to submit requests, book appointments, and provide feedback through a unified interface. Simultaneously, it provides a simulated environment for government workers and administrators to validate requests and track system performance.
-+1
+---
 
-✨ Key Features
-👤 User Management
-Role-Based Access: Tailored frontend interfaces for Citizens, Workers, and Admins.
+## Key Features
 
+### User Management
+- **Role-Based Access**: Tailored frontend views for Citizens, Municipal Workers, and Administrators.
+- **Authentication Workflows**: Front-end validation for registration and sign-in (`S'inscrire`, `S'authentifier`).
 
-Simulated Authentication: Front-end validation for registration and login workflows (S'inscrire, S'authentifier).
+### Service Requests
+- **Digital Document Workflows**: Interfaces for citizens to create, edit, and track administrative requests.
+- **Validation Engine**: Worker dashboards for reviewing and approving submitted files.
+- **Status Tracking**: Live visual progress indicators for citizen submissions.
 
-📄 Service Requests
+### Appointments
+- **Smart Scheduling**: Booking and reservation management for municipal services.
+- **Digital Receipts**: Confirmation views generated upon successful booking.
 
-Digital Document Workflows: Interfaces for citizens to add, modify, or delete requests.
+### Complaints & Feedback
+- **Service Evaluation**: Interactive 1–5 star rating components.
+- **Direct Reporting**: Grievance submission forms routed to supervisors.
 
+### Admin Dashboard
+- **Performance Analytics**: Visual statistics tracking request throughput and system metrics.
+- **System Oversight**: Supervision controls for monitoring overall municipal efficiency.
 
-Validation Engine: Dashboard views for government workers to review and validate documents.
+---
 
-Status Tracking: Visual feedback for citizens on the progress of their submitted files.
+## System Architecture
 
-📅 Appointments
+Designed with **UML** following the ICSI methodology:
 
-Smart Scheduling: UI for citizens to book and manage reservations for specific services.
+- **Functional Analysis**: Use Case Diagrams mapping actor interactions and municipal services.
+- **Dynamic Modeling**: Sequence Diagrams defining chronological request/validation flows.
+- **Static Modeling**: Analysis Class Diagrams modeling core entities (`Users`, `Requests`, `Appointments`, `Feedback`) and their relationships.
 
+---
 
-Digital Receipts: Simulated confirmation mechanisms upon successful booking.
+## Module Branches
 
-📢 Complaints & Feedback
+Feature modules are organized across dedicated branches in this repository:
 
-Service Evaluation: Interactive 1–5 star rating components.
+| Branch | Scope |
+| --- | --- |
+| `integration` | Combined module integration branch |
+| `user` / `tryuser` | Citizen, worker & admin user interfaces |
+| `requests` | Document request submission & validation |
+| `forum` | Community forum discussions |
+| `parks&recreation` | Municipal parks & recreation services |
+| `transport-ui` | Public transport service UI |
+| `template` | Shared layout & UI template |
 
-Direct Reporting: Forms for citizens to report grievances to supervisors.
+---
 
-📊 Admin Dashboard
+## Tech Stack
 
-Performance Analytics: Visual data representations of system statistics.
+Built with standard web technologies (**HTML5**, **CSS3**, **Vanilla JavaScript**) focused on clean DOM manipulation, modular UI views, and responsive layout without heavy framework overhead.
 
+---
 
-System Oversight: High-level supervision tools to monitor overall efficiency.
+## Contributors
 
-🏗️ System Architecture
-The system is built on a rigorous software engineering foundation using the Unified Modeling Language (UML):
+- **Hamza** (`@hamza1802`)
+- **Ilyes**
+- **Hedi**
+- **Amine**
+- **Amen Allah**
 
+---
 
-Functional Analysis: Driven by Use Case Diagrams to map out actor interactions and system services.
-+2
+## Acknowledgments
 
-
-Dynamic Modeling: Sequence diagrams used to plan the chronological flow of messages and real-time logic.
-+1
-
-
-Static Modeling: Analysis Class Diagrams defining the structural data entities (e.g., Users, Requests) and their relationships.
-+1
-
-🛠️ Tech Stack
-This project is built purely with standard web technologies, focusing on clean code, DOM manipulation, and responsive design without the overhead of heavy frameworks.
-👥 Contributors
-This project was built collaboratively by:
-
-💻 Hamza * 💻 Ilyes * 💻 Hedi * 💻 Amine * 💻 Amen Allah ---
-
-🎓 Acknowledgments
-Heartfelt thanks to the UP GL-BD team  for their comprehensive tutorials.
-
-Thank you to the ICSI Faculty at Esprit  for the pedagogical framework and case studies that guided our UML modeling and architectural design.
+- **UP GL-BD** team for their project guidance and tutorials.
+- **ICSI Faculty at ESPRIT** for the pedagogical framework and case studies guiding UML modeling and system design.
